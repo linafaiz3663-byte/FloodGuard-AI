@@ -1,0 +1,6 @@
+
+*.nc4
+__pycache__/
+.venv/
+venv/
+.env
